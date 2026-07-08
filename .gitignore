@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Temporary and log files
+*.log
+*.tmp
+~$*
+
+# Large generated archives
+*.zip
+*.7z
+*.rar
